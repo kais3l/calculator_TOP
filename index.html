@@ -2,20 +2,64 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width = device-width initial-scale = 1.0">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <script src="calculator.js" defer></script>
         <link rel="stylesheet" href="styles.css">
     </head>
-    <header>
-        <h1>CALC</h1>
-        <h6>If you're new to the stream chat, calc stands for calculator</h6>
-    </header>
+    <body>
+        <header>
+            <h1>CALC</h1>
+            <h6>If you're new to the stream chat; calc stands for calculator!</h6>
+        </header>
 
-    <main>
+        <main>
+            <div id="container">
+                <div id="screen">
+                    <div id="expression"></div>
+                    <div id="textarea"></div>
+                </div>
+                <div class="btnContainer">
+                    <div class="row">
+                        <button class="btns" id="clear">AC</button>
+                        <button class="btns" id="sign">+/-</button>
+                        <button class="btns operator" value="%">%</button>
+                        <button class="btns operator" value="/">/</button>
+                    </div>
 
-    </main>
+                    <div class="row">
+                        <button class="btns number" value="7">7</button>
+                        <button class="btns number" value="8">8</button>
+                        <button class="btns number" value="9">9</button>
+                        <button class="btns operator" value = "*">×</button>
+                    </div>
 
-    <footer>
-        <p>Copyright &copy kais3l</p>
-    </footer>
+                    <div class="row">
+                        <button class="btns number" value="4">4</button>
+                        <button class="btns number" value="5">5</button>
+                        <button class="btns number" value="6">6</button>
+                        <button class="btns operator" value="-">-</button>
+                    </div>
+
+                    <div class="row">
+                        <button class="btns number" value="1">1</button>
+                        <button class="btns number" value="2">2</button>
+                        <button class="btns number" value="3">3</button>
+                        <button class="btns operator" value="+">+</button>
+                    </div>
+                    
+                    <div class="row">
+                        <button class="btns" id="backspace"><=</button>
+                        <button class="btns number" value="0" id="zero">0</button>
+                        <button class="btns" id="decimal" value=".">.</button>
+                        <button class="btns" id="equals" value="=">=</button>
+                    </div> 
+                </div>
+
+            </div>
+        </main>
+
+        <footer>
+            <p>Copyright &copy kais3l</p>
+        </footer>
+    </body>
 </html>
